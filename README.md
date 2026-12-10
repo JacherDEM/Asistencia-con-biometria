@@ -200,6 +200,3 @@ Proyecto desarrollado por un equipo de 3 integrantes activos:
 
 ---
 
-## 📄 Licencia
-
-`[Elegir una: MIT / uso académico]`
